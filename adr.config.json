@@ -1,0 +1,7 @@
+{
+  "dir": "docs/adr",
+  "exclude": ["000-*.md"],
+  "required_sections": ["Status", "Context", "Decision", "Consequences"],
+  "status_values": ["Accepted", "Rejected", "Deprecated"],
+  "warn_on_numbering_gap": true
+}
